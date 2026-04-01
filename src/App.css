@@ -1,0 +1,371 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a472a 0%, #2d5a3a 100%);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.header-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  color: #1a472a;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.btn-reset {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4757;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 1rem;
+}
+
+.btn-reset:hover {
+  background: #ff3838;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+}
+
+/* Placar */
+.placar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.jogador {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 30px;
+  border-radius: 12px;
+  min-width: 200px;
+  justify-content: space-between;
+}
+
+.jogador1 {
+  background: linear-gradient(135deg, #4834d4 0%, #686de0 100%);
+  color: white;
+}
+
+.jogador2 {
+  background: linear-gradient(135deg, #eb4d4b 0%, #ff7979 100%);
+  color: white;
+}
+
+.jogador-nome {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.jogador-pontos {
+  font-size: 2rem;
+  font-weight: bold;
+  background: rgba(255,255,255,0.2);
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+
+/* Painel de Ações */
+.painel-acoes {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+.btn-modo {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-modo:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.btn-modo.ativo {
+  background: white;
+  color: #1a472a;
+  border-color: white;
+}
+
+/* Arena */
+.arena {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 30px;
+  min-height: 600px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  width: 280px;
+  border: 4px solid;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card-imagem-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.card-imagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.card:hover .card-imagem {
+  transform: scale(1.05);
+}
+
+.card-raridade {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card-nome {
+  margin: 15px 0;
+  font-size: 1.3rem;
+  color: #333;
+  text-align: center;
+  font-weight: bold;
+}
+
+.card-atributos {
+  padding: 15px;
+  background: #f8f9fa;
+}
+
+.atributo {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.atributo:last-child {
+  border-bottom: none;
+}
+
+.atributo span:first-child {
+  color: #555;
+  font-weight: 500;
+}
+
+.atributo-valor {
+  font-weight: bold;
+  color: #1a472a;
+  background: #e9ecef;
+  padding: 3px 10px;
+  border-radius: 15px;
+}
+
+/* Modo Galeria */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Modo Duelo */
+.duelo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.cartas-duelo {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.carta-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.jogador-tag {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.jogador1-tag {
+  background: linear-gradient(135deg, #4834d4 0%, #686de0 100%);
+}
+
+.jogador2-tag {
+  background: linear-gradient(135deg, #eb4d4b 0%, #ff7979 100%);
+}
+
+.btn-ponto {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.btn-ponto1 {
+  background: #4834d4;
+}
+
+.btn-ponto2 {
+  background: #eb4d4b;
+}
+
+.btn-ponto:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.btn-sortear {
+  padding: 18px 50px;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: linear-gradient(135deg, #1a472a 0%, #2d5a3a 100%);
+  color: white;
+  border: 2px solid white;
+  box-shadow: 0 10px 30px rgba(26, 71, 42, 0.4);
+}
+
+.btn-sortear:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(26, 71, 42, 0.6);
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  text-align: center;
+  color: white;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .header-titulo {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .placar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .jogador {
+    width: 100%;
+  }
+  
+  .painel-acoes {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .galeria {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  
+  .cartas-duelo {
+    gap: 30px;
+  }
+  
+  .card {
+    width: 260px;
+  }
+}
